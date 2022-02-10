@@ -27,6 +27,7 @@ const char * apppage4 = "startup.js\"></script>"
 
 This is constructed from the webapp address and the device address.
 
+NOTE: The device responds to any OPTIONS with a very permissive CORS header - required for the webapp to work.  This could in the future be restricted to the chosen domain of the webapp source.
 
 The startup.js is read from the webapp webserver, and contains a list of .vue files which are loaded at page load, dependencies first, using http-vue-loader.
 
